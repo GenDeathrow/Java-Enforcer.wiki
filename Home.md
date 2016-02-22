@@ -13,7 +13,7 @@ Each line is a new mod.. do not add commas or any separator.
 
 Other than modid it will also work with mod names(not a lot of testing though.)
 
-# **Example:**
+**Example:**
 
     S:"Unsupported Mods List" <
         BuildCraft|Core
