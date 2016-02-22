@@ -1,6 +1,6 @@
 # Config Help
 
-**Enforce Java Version:** will only take the java version and no the specific version. example is 1.6 or 1.8 but will not take 1.8.1_31.
+**Enforce Java Version:** will only take the java version and not the specific version. example is 1.6 or 1.8 but will not take 1.8.1_31.
 
 ***
 
