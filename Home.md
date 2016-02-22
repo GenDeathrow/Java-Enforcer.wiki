@@ -9,8 +9,19 @@
 ***
 
 **Unsupported Mods List:** is a list of mods that will cause the mod pack to crash. Mainly for many client side mods. This will help keep crash reports to mods you included. 
+Each line is a new mod.. do not add commas or any separator. 
+
+Other than modid it will also work with mod names(not a lot of testing though.)
+
+## **Example:**
+
+    S:"Unsupported Mods List" <
+        BuildCraft|Core
+        PneumaticCraft
+     >
+
+
 
 ***
 
 **is Optifine Compatible:** well.. is it optifine compatible.. cause if not.. it will crash.
-
